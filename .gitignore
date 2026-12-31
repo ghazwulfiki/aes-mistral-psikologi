@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+dataset.csv
+essay_dataset.csv
+ground_truth.csv
+hasil_penilaian_*.csv
+*.csv
+!sample_data/*.csv
